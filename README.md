@@ -1,0 +1,2 @@
+# WordPress_SEO_optimization_plugin
+不少搜索引擎喜欢索引wp-json以及页面2、3这些无关紧要的页面并出现在搜索结果当中，所以为了解决搜索引擎索引这些页面，通过向页面元素和HTTP头中添加noindex标签达到目的
